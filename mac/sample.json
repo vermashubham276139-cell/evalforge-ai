@@ -1,0 +1,29 @@
+{
+ "name":"Atlas • Customer support",
+ "documents":{
+  "returns":"Unused items qualify for returns within 30 days. Keep the original packaging.",
+  "refunds":"Refunds arrive in 5 business days after approval. Banks may take longer.",
+  "shipping":"Standard delivery takes 4 days. Express delivery takes 2 days.",
+  "security":"Password reset links expire in 15 minutes. Request another link from the login page.",
+  "billing":"Billing invoices are available in Account settings. Download them as PDF files.",
+  "pause":"Subscriptions can be paused for 60 days. Pausing keeps your saved preferences.",
+  "contact":"The support team is available Monday to Friday. Chat opens at 9 AM.",
+  "warranty":"All devices include a 12 month warranty. Accidental damage is excluded.",
+  "cancel":"Cancel an order before dispatch. Dispatched orders cannot be cancelled.",
+  "exchange":"Size exchanges are free for members. Other customers pay a shipping fee."
+ },
+ "cases":[
+  ["How long is the return window?","30 days","returns"],
+  ["When do refunds arrive?","5 business days","refunds"],
+  ["How fast is express delivery?","2 days","shipping"],
+  ["When does a password reset link expire?","15 minutes","security"],
+  ["Where can I find my invoice?","Account settings","billing"],
+  ["Can I pause a subscription and for how long?","60 days","pause"],
+  ["Which days is support available?","Monday to Friday","contact"],
+  ["How long is the device warranty?","12 months","warranty"],
+  ["When can I cancel an order?","before dispatch","cancel"],
+  ["Who gets free size exchanges?","members","exchange"],
+  ["How much time do I have to send an unused item back?","30 days","returns"],
+  ["When will my money be credited?","5 business days","refunds"]
+ ]
+}
